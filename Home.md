@@ -34,7 +34,6 @@
 |[박철민](https://github.com/fe26min)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=fe26min)](https://solved.ac/fe26min)|[서현영](https://github.com/magnolia5)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=magnolia5)](https://solved.ac/magnolia5)|
 |[최은녕](https://github.com/doseee)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=doseee)](https://solved.ac/doseee)|[이명주](https://github.com/mmmmjjj)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=qorwnsmj)](https://solved.ac/qorwnsmj)|
 |[이현진](https://github.com/ramelHJ)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=ehj1107)](https://solved.ac/ehj1107)|[채정영](https://github.com/qpalzmm22)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=qpalzmm22)](https://solved.ac/qpalzmm22)|
-|[홍주완](https://github.com/vjvl95)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=vjvl95)](https://solved.ac/vjvl95)|||
 
 <br><br>
 
