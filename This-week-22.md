@@ -11,7 +11,9 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.02(월)|[[1753] 최단경로](https://www.acmicpc.net/problem/1753)|`그래프 이론` `다익스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.03(화)|[[1707] 이분그래프](https://www.acmicpc.net/problem/1707)|`그래프 탐색` `이분그래프`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.03(화)|[[2447] 별찍기 - 10](https://www.acmicpc.net/problem/2447)|`분할정복`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.04(화)|[[18116] 로봇 조립](https://www.acmicpc.net/problem/18116)|`분리 집합`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.04(화)|[[3079] 입국심사](https://www.acmicpc.net/problem/3079)|`이분 탐색`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.05(수)|[[11052] 카드 구매하기](https://www.acmicpc.net/problem/11052)|`다이나막 프로그래`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.01.05(수)|[[1938] 통나무 옮기기](https://www.acmicpc.net/problem/1938)|`구현` `너비 우선 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.04(수)|[[18116] 로봇 조립](https://www.acmicpc.net/problem/18116)|`분리 집합`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.04(수)|[[3079] 입국심사](https://www.acmicpc.net/problem/3079)|`이분 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.05(목)|[[11052] 카드 구매하기](https://www.acmicpc.net/problem/11052)|`다이나막 프로그래`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.01.05(목)|[[1938] 통나무 옮기기](https://www.acmicpc.net/problem/1938)|`구현` `너비 우선 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.06(금)|[[14500] 테트로미노](https://www.acmicpc.net/problem/14500)|`구현` `브루트포스 알고리즘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.01.06(금)|[[14501] 퇴사 옮기기](https://www.acmicpc.net/problem/14501)|`다이나믹 프로그래밍` `브루트포스 알고리즘`|백준|
