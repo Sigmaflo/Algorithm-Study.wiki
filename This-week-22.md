@@ -17,3 +17,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.01.05(목)|[[1938] 통나무 옮기기](https://www.acmicpc.net/problem/1938)|`구현` `너비 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.06(금)|[[14500] 테트로미노](https://www.acmicpc.net/problem/14500)|`구현` `브루트포스 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.01.06(금)|[[14501] 퇴사 옮기기](https://www.acmicpc.net/problem/14501)|`다이나믹 프로그래밍` `브루트포스 알고리즘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.07(토)|[[20040] 사이클 게임](https://www.acmicpc.net/problem/20040)|`자료구조` `분리집합`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.01.07(토)|[[3665] 최종 순위](https://www.acmicpc.net/problem/3665)|`그래프 이론` `위상정렬`|백준|
