@@ -19,3 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.01.06(금)|[[14501] 퇴사 옮기기](https://www.acmicpc.net/problem/14501)|`다이나믹 프로그래밍` `브루트포스 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.07(토)|[[20040] 사이클 게임](https://www.acmicpc.net/problem/20040)|`자료구조` `분리집합`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.01.07(토)|[[3665] 최종 순위](https://www.acmicpc.net/problem/3665)|`그래프 이론` `위상정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.01.08(일)|[[1449] 수리공 항승](https://www.acmicpc.net/problem/1449)|`그리디 알고리즘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.08(일)|[[14503] 로봇 청소기](https://www.acmicpc.net/problem/14503)|`구현` `시뮬레이션`|백준|
