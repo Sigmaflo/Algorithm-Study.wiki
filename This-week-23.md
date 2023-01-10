@@ -11,4 +11,6 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.09(월)|[[9935] 문자열 폭발](https://www.acmicpc.net/problem/9935)|`문자열` `스택`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.10(화)|[[21317] 징검다리 건너기](https://www.acmicpc.net/problem/21317)|`DP`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.10(화)|[[3078] 좋은 친구](https://www.acmicpc.net/problem/3078)|`슬라이딩 윈도우` `큐`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.01.11(수)|[[2579] 계단 오르기](https://www.acmicpc.net/problem/2579)|`DP`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.11(수)|[[10026] 적록색약](https://www.acmicpc.net/problem/10026)|`깊이 우선 탐색` `너비 우선 탐색`|백준|
 
