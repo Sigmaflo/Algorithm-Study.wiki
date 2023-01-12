@@ -13,4 +13,6 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.10(화)|[[3078] 좋은 친구](https://www.acmicpc.net/problem/3078)|`슬라이딩 윈도우` `큐`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.01.11(수)|[[2579] 계단 오르기](https://www.acmicpc.net/problem/2579)|`DP`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.11(수)|[[10026] 적록색약](https://www.acmicpc.net/problem/10026)|`깊이 우선 탐색` `너비 우선 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.12(목)|[[2661] 좋은수열](https://www.acmicpc.net/problem/2661)|`백트래킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.12(목)|[[11779] 최소비용 구하기 2](https://www.acmicpc.net/problem/11779)|`다익스트라`|백준|
 
