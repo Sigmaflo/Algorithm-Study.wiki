@@ -17,3 +17,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.12(목)|[[11779] 최소비용 구하기 2](https://www.acmicpc.net/problem/11779)|`다익스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.01.13(금)|[[17086] 아기 상어 2](https://www.acmicpc.net/problem/17086)|`브루트포스`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.01.13(금)|[[16118] 달빛여우](https://www.acmicpc.net/problem/16118)|`다익스트라`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.14(토)|[[9466] 텀 프로젝트](https://www.acmicpc.net/problem/9466)|`그래프 탐`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.14(토)|[[2667] 단지번호붙이기](https://www.acmicpc.net/problem/2667)|`그래프 탐색`|백준|
