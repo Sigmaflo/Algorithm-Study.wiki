@@ -19,3 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.01.13(금)|[[16118] 달빛여우](https://www.acmicpc.net/problem/16118)|`다익스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.14(토)|[[9466] 텀 프로젝트](https://www.acmicpc.net/problem/9466)|`그래프 탐`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.14(토)|[[2667] 단지번호붙이기](https://www.acmicpc.net/problem/2667)|`그래프 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.15(일)|[[17404] RGB거리 2](https://www.acmicpc.net/problem/17404)|`DP`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.15(일)|[[1806] 부분합](https://www.acmicpc.net/problem/1806)|`투 포인터` `누적 합`|백준|
