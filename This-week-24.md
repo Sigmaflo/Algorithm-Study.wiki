@@ -13,3 +13,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.17(화)|[[1987] 알파벳](https://www.acmicpc.net/problem/1987)|`그래프 탐색` `백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.18(수)|[[2493] 탑](https://www.acmicpc.net/problem/2493)|`자료구조` `스택`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.18(수)|[[1238] 파티](https://www.acmicpc.net/problem/1238)|`그래프 이론` `데이크스트라`|백준|
+|Lv.2|2023.01.19(목)|[[42860] 조이스틱](https://school.programmers.co.kr/learn/courses/30/lessons/42860)|`그리디`|프로그래머스|
+|Lv.3|2023.01.19(목)|[[42627] 디스크 컨트롤러](https://school.programmers.co.kr/learn/courses/30/lessons/42627)|`힙`|프로그래머스|
