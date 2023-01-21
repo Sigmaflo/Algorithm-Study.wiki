@@ -19,4 +19,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.20(금)|[[1149] RGB거리](https://www.acmicpc.net/problem/1149)|`DP`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.21(토)|[[1941] 소문난 칠공주](https://www.acmicpc.net/problem/1941)|`그래프 탐색` `백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.21(토)|[[1715] RGB거리](https://www.acmicpc.net/problem/1715)|`우선순위 큐`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.22(일)|[[9466] 텀 프로젝트](https://www.acmicpc.net/problem/9466)|`dfs`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.01.22(일)|[[4963] 섬의 개수](https://www.acmicpc.net/problem/4963)|`dfs` `dfs`|백준|
+
 
