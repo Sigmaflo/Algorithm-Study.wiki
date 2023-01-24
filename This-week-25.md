@@ -11,4 +11,6 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.23(월)|[[1062] 가르침](https://www.acmicpc.net/problem/1062)|`비트마스킹` `백트래킹` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.24(화)|[[27210] 신을 모시는 사당](https://www.acmicpc.net/problem/27210)|`다이나믹 프로그래밍` `누적합`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.24(화)|[[2668] 숫자고르기](https://www.acmicpc.net/problem/2668)|`그래프 탐색` `깊이 우선 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.25(수)|[[22865] 가장 먼 곳](https://www.acmicpc.net/problem/22865)|`최단 경로`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.25(수)|[[2239] 스도쿠](https://www.acmicpc.net/problem/2239)|`백트래킹`|백준|
 
