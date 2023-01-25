@@ -13,4 +13,6 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.24(화)|[[2668] 숫자고르기](https://www.acmicpc.net/problem/2668)|`그래프 탐색` `깊이 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.25(수)|[[22865] 가장 먼 곳](https://www.acmicpc.net/problem/22865)|`최단 경로`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.25(수)|[[2239] 스도쿠](https://www.acmicpc.net/problem/2239)|`백트래킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.26(목)|[[17140] 이차원 배열과 연산](https://www.acmicpc.net/problem/17140)|`구현` `정렬` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.26(목)|[[17142] 연구소 3](https://www.acmicpc.net/problem/17142)|`그래프 이론` `브루트포스 알고리즘` `너비 우선 탐색`|백준|
 
