@@ -17,3 +17,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.26(목)|[[17142] 연구소 3](https://www.acmicpc.net/problem/17142)|`그래프 이론` `브루트포스 알고리즘` `너비 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.01.27(금)|[[1764] 듣보잡](https://www.acmicpc.net/problem/1764)|`자료구조` `문자열`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.01.27(금)|[[1450] 냅색문제](https://www.acmicpc.net/problem/1450)|`이분탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.28(토)|[[16236] 아기 상어](https://www.acmicpc.net/problem/16236)|`구현` `그래프 이론` `그래프 탐색` `너비 우선 탐색` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.28(토)|[[1600] 말이 되고픈 원숭이](https://www.acmicpc.net/problem/1600)|`그래프 이론` `그래프 탐색` `너비 우선 탐색`|백준|
