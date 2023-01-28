@@ -19,3 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.01.27(금)|[[1450] 냅색문제](https://www.acmicpc.net/problem/1450)|`이분탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.28(토)|[[16236] 아기 상어](https://www.acmicpc.net/problem/16236)|`구현` `그래프 이론` `그래프 탐색` `너비 우선 탐색` `시뮬레이션`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.28(토)|[[1600] 말이 되고픈 원숭이](https://www.acmicpc.net/problem/1600)|`그래프 이론` `그래프 탐색` `너비 우선 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.29(일)|[[1715] 카드 정렬하기](https://www.acmicpc.net/problem/1715)|`구현` `그래프 이론` `그래프 탐색` `너비 우선 탐색` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.29(일)|[[9465] 스티커](https://www.acmicpc.net/problem/9465)|`다이나믹 프로그래밍`|백준|
