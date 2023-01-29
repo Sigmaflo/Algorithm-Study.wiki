@@ -7,5 +7,5 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--|
-|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.23(월)|[[10422] 괄호](https://www.acmicpc.net/problem/10422)|`다이나믹 프로그래밍`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.23(월)|[[1062] 가르침](https://www.acmicpc.net/problem/1062)|`비트마스킹` `백트래킹` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.30(월)|[[6593] 상범 빌딩](https://www.acmicpc.net/problem/6593)|`너비 우선 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.30(월)|[[12852] 1로 만들기 2](https://www.acmicpc.net/problem/12852)|`다이나믹 프로그래밍` |백준|
