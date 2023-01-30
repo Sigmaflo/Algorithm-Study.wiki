@@ -10,4 +10,4 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.01.30(월)|[[6593] 상범 빌딩](https://www.acmicpc.net/problem/6593)|`너비 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.01.30(월)|[[12852] 1로 만들기 2](https://www.acmicpc.net/problem/12852)|`다이나믹 프로그래밍` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.01.31(화)|[[2015] 수들의 합4](https://www.acmicpc.net/problem/2015)|`누적합` |백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.31(화)|[[9470] Strahler 순서](https://www.acmicpc.net/problem/9470)|`우ㅠㅣ상 정렬` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.31(화)|[[9470] Strahler 순서](https://www.acmicpc.net/problem/9470)|`위상 정렬` |백준|
