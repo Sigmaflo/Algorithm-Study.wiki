@@ -13,3 +13,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.01.31(화)|[[9470] Strahler 순서](https://www.acmicpc.net/problem/9470)|`위상 정렬` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.01(수)|[[7576] 토마토](https://www.acmicpc.net/problem/7576)|`너비 우선 탐색` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.02.01(수)|[[2178] 미로 탐색](https://www.acmicpc.net/problem/2178)|`너비 우선 탐색` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.01(수)|[[17953] 디저트](https://www.acmicpc.net/problem/17953)|`다이나믹 프로그래밍`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.01(수)|[[2593] 보물섬](https://www.acmicpc.net/problem/2593)|`너비 우선 탐색` |백준|
