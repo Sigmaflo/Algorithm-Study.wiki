@@ -15,5 +15,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.02.01(수)|[[2178] 미로 탐색](https://www.acmicpc.net/problem/2178)|`너비 우선 탐색` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.02(목)|[[17953] 디저트](https://www.acmicpc.net/problem/17953)|`다이나믹 프로그래밍`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.02(목)|[[2589] 보물섬](https://www.acmicpc.net/problem/2589)|`너비 우선 탐색` |백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.02.03(금)|[[2637] 장난감 조립](https://www.acmicpc.net/problem/2637)|`위상 정렬` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.02.03(금)|[[2637] 장난감 조립](https://www.acmicpc.net/problem/2637)|`위상 정렬` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.03(금)|[[11000]강의실 배정](https://www.acmicpc.net/problem/11000)|`그리디 알고리즘` |백준|
