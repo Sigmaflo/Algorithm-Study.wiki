@@ -17,5 +17,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.02(목)|[[2589] 보물섬](https://www.acmicpc.net/problem/2589)|`너비 우선 탐색` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.03(금)|[[2637] 장난감 조립](https://www.acmicpc.net/problem/2637)|`위상 정렬` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.03(금)|[[11000]강의실 배정](https://www.acmicpc.net/problem/11000)|`그리디 알고리즘` |백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.04(토)|[[15817] 배수 공사](https://www.acmicpc.net/problem/15817)|`다이나믹 프로그래밍` `배낭 문제` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.02.04(토)|[[1194] 달이 차오른다, 가자.](https://www.acmicpc.net/problem/1194)|`비트마스킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.04(토)|[[20056] 마법사 상어와 파이어볼](https://www.acmicpc.net/problem/20056)|`구현` `시물레이션` |백준|
