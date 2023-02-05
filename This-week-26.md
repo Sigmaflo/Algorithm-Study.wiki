@@ -19,5 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.03(금)|[[11000]강의실 배정](https://www.acmicpc.net/problem/11000)|`그리디 알고리즘` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.02.04(토)|[[1194] 달이 차오른다, 가자.](https://www.acmicpc.net/problem/1194)|`비트마스킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.04(토)|[[20056] 마법사 상어와 파이어볼](https://www.acmicpc.net/problem/20056)|`구현` `시물레이션` |백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.05(알)|[[1949] 우수 마을](https://www.acmicpc.net/problem/1949)|`dp` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.05(일)|[[1949] 우수 마을](https://www.acmicpc.net/problem/1949)|`dp` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.02.05(일)|[[13418] 학교 탐방하기](https://www.acmicpc.net/problem/13418)|`최소 신장 트리` |백준|
