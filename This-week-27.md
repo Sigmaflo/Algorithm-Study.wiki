@@ -11,3 +11,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.02.36(월)|[[17779] 게리맨더링 2](https://www.acmicpc.net/problem/17779)|`너비 우선 탐색` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.07(화)|[[13913] 숨바꼭질 4](https://www.acmicpc.net/problem/13913)|`그래프 이론` `그래프 탐색` `너비 우선 탐색` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.02.07(화)|[[11085] 군사 이동](https://www.acmicpc.net/problem/11085)|`자료 구조` `그래프 이론` `그래프 탐색` `분리 집합`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.08(수)|[[13913] 사전](https://www.acmicpc.net/problem/1256)|`다이나믹 프로그래밍` `조합론` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.08(수)|[[11404] 플로이드](https://www.acmicpc.net/problem/11404)|`플로이드-워셜`|백준|
