@@ -17,3 +17,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.09(목)|[[21940] 가운데에서 만나기](https://www.acmicpc.net/problem/21940)|`그래프 이론` `플로이드-워셜`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.02.10(금)|[[2146] 다리 만들기](https://www.acmicpc.net/problem/2146)|`bfs`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.02.10(금)|[[1991] 트리 순회](https://www.acmicpc.net/problem/1991)|`트리` `재귀`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.02.10(금)|[[14658] 하늘에서 별똥별이 빗발친다](https://www.acmicpc.net/problem/14658)|`브루트포스 알고리즘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.10(금)|[[1781] 컵라면](https://www.acmicpc.net/problem/1781)|`그리디 알고리즘` |백준|
