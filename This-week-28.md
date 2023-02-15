@@ -13,3 +13,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.14(화)|[[2166] 다각형의 면적](https://www.acmicpc.net/problem/2166)|`기하학` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.15(수)|[[1202] 보석 도둑](https://www.acmicpc.net/problem/1202)| `그리디 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.02.15(수)|[[2531] 회전 초밥](https://www.acmicpc.net/problem/2531)|`두 포인터` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.15(목)|[[17822] 원판 돌리기](https://www.acmicpc.net/problem/17822)|`구현` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.15(목)|[[20055] 컨테이어 벨트 위의 로봇](https://www.acmicpc.net/problem/20055)|`구현` |백준|
