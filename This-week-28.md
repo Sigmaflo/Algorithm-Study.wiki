@@ -16,4 +16,4 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.15(목)|[[17822] 원판 돌리기](https://www.acmicpc.net/problem/17822)|`구현` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.15(목)|[[20055] 컨테이어 벨트 위의 로봇](https://www.acmicpc.net/problem/20055)|`구현` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.16(금)|[[3020] 개똥벌레](https://www.acmicpc.net/problem/3020)|`이분 탐색` `누적 합` |백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.16(금)|[[1915] 가장 큰 정사각형](https://www.acmicpc.net/problem/1915)|`다이나믹 프로글매ㅣㅇ` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.16(금)|[[1915] 가장 큰 정사각형](https://www.acmicpc.net/problem/1915)|`다이나믹 프로그래밍` |백준|
