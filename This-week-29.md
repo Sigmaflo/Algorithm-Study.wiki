@@ -11,3 +11,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.02.20(월)|[[3085] 사탕게임](https://www.acmicpc.net/problem/3085)|`구현`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.02.21(화)|[[1406] 에디터](https://www.acmicpc.net/problem/1406)| `스택` `연결 리스트` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.21(화)|[[1253] 좋다](https://www.acmicpc.net/problem/1253)|`이분탐색` `해시` `두 포인터` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.02.22(수)|[[13335] 트럭](https://www.acmicpc.net/problem/13335)| `구현` `시뮬레이션` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.22(수)|[[1976] 여행 가자](https://www.acmicpc.net/problem/1976)|`분리집합` |백준|
