@@ -15,3 +15,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.02.22(수)|[[1976] 여행 가자](https://www.acmicpc.net/problem/1976)|`분리집합` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.23(목)|[[13335] 트럭](https://www.acmicpc.net/problem/19236)| `구현` `시뮬레이션` `백트래킹` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.02.23(목)|[[6236] 용돈 관리](https://www.acmicpc.net/problem/6236)| `이분 탐색` `매개 변수 탐색` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.24(금)|[[2668] 숫자고르기](https://www.acmicpc.net/problem/2668)| `깊이 우선 탐색` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.02.24(금)|[[1138] 한 줄로 서기](https://www.acmicpc.net/problem/1138)| `구현` |백준|
