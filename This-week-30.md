@@ -7,5 +7,7 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--|
-|<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.02.27(월)|[[2331] 반복수열](https://www.acmicpc.net/problem/2331)| `수학` `구현` |백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.02.27(월)|[[9466] 반복수열](https://www.acmicpc.net/problem/9466)| `dfs` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.02.27(월)|[[21943] 연산 최대로](https://www.acmicpc.net/problem/21943)|`그리디 알고리즘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.02.27(월)|[[22862] 가장 긴 짝수 연속한 부분 수열 (large)](https://www.acmicpc.net/problem/22862)|`두 포인터`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.02.28(화)|[[2146] 다리 만들기](https://www.acmicpc.net/problem/2146)| `너비 우선 탐색` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.02.28(화)|[[11048] 이동하기](https://www.acmicpc.net/problem/11048)|`다이나믹 프로그래밍` |백준|
