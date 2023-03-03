@@ -15,3 +15,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.03.01(수)|[[10986] 나머지 합](https://www.acmicpc.net/problem/10986)|`누적 합` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.02(목)|[[2293] 동전 1](https://www.acmicpc.net/problem/2293)| `다이나믹 프로그래밍` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.02(목)|[[5014] 스타트링크](https://www.acmicpc.net/problem/5014)|`너비 우선 탐색` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.03.03(금)|[[2134] 창고 이전](https://www.acmicpc.net/problem/2134)|`그리디` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.03(금)|[[17298] 오큰수](https://www.acmicpc.net/problem/17298)|`스택` |백준|
