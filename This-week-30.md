@@ -19,3 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.03(금)|[[17298] 오큰수](https://www.acmicpc.net/problem/17298)|`스택` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.04(토)|[[1107] 리모컨](https://www.acmicpc.net/problem/1107)|`브루트포스` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/6.svg"/>|2023.03.04(토)|[[1476] 날짜 계산](https://www.acmicpc.net/problem/1476)|`브루트포스` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.05(일)|[[1976] 여행 가자](https://www.acmicpc.net/problem/1976)|`분리 집합` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.03.05(일)|[[19941] 햄버거 분배](https://www.acmicpc.net/problem/19941)|`그리디` |백준|
