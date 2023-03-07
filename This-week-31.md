@@ -11,3 +11,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.05(월)|[[1922] 네트워크 연결](https://www.acmicpc.net/problem/1922)|`그래프 이론`
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.07(화)|[[3826] 스타일리시](https://www.acmicpc.net/problem/3826)|`브루트 포스`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.07(화)|[[21278] 호석이 두 마리 치킨](https://www.acmicpc.net/problem/21278)|`그래프 이론` `브루트 포스` `BFS` `플로이드 워쉘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.08(수)|[[1931] 회의실 배정](https://www.acmicpc.net/problem/1931)|`그리디 알고리즘` `정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.08(수)|[[5052] 전화번호 목록](https://www.acmicpc.net/problem/5052)|`자료 구조` `문자열` `정렬` `트리` `트라이`|백준|
