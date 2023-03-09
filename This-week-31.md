@@ -15,4 +15,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.08(수)|[[5052] 전화번호 목록](https://www.acmicpc.net/problem/5052)|`자료 구조` `문자열` `정렬` `트리` `트라이`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.03.09(목)|[[4963] 섬의 개수](https://www.acmicpc.net/problem/4963)|`그래프 이론` `그래프 탐색` `너비 우선 탐색` `깊이 우선 탐색` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.03.09(목)|[[6051] 시간 여행](https://www.acmicpc.net/problem/6051)|`자료 구조` `구현` `스택` |백준|
-
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.10(금)|[[2531] 회전 초밥](https://www.acmicpc.net/problem/2531)|`브루트 포스` `투 포인터` `슬라이딩 윈도우` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.10(금)|[[1806] 부분합](https://www.acmicpc.net/problem/1806)|`누적 합` `투 포인터` |백준|
