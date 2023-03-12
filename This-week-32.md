@@ -1,0 +1,11 @@
+Welcome to the Algorithm-Study wiki!
+
+### 📆 2023.03.13 ~ 2023.03.19
+
+***
+
+### ✏️ 알고리즘 문제
+|난이도|날짜|문제|분류|출처|
+|:--:|:--:|--|--|--| 
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.03.13(월)|[[18310] 안테나](https://www.acmicpc.net/problem/18310)|`수학` `그리디 알고리즘` `정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.03.13(월)|[[17780] 새로운 게임](https://www.acmicpc.net/problem/17780)|`구현` `시뮬레이션`|백준|
