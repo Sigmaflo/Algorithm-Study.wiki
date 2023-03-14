@@ -9,5 +9,5 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.03.13(월)|[[18310] 안테나](https://www.acmicpc.net/problem/18310)|`수학` `그리디 알고리즘` `정렬`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.03.13(월)|[[17780] 새로운 게임](https://www.acmicpc.net/problem/17780)|`구현` `시뮬레이션`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.14(화)|[[20166] 문자열 지옥에 빠진 호석](https://www.acmicpc.net/problem/20166)|`해시` `문자열`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.14(화)|[[20166] 문자열 지옥에 빠진 호석](https://www.acmicpc.net/problem/20166)|`해시` `그래프`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.14(화)|[[13905] 세부](https://www.acmicpc.net/problem/13905)|`최소신장트리` |백준|
