@@ -33,9 +33,8 @@
 |[김성용](https://github.com/Soeng-dev)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=tjddyd1565)](https://solved.ac/tjddyd1565)|[김세진](https://github.com/kim-se-jin)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=mong7399)](https://solved.ac/mong7399)|
 |[김주성](https://github.com/sigmaflo)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=sigmaflo2)](https://solved.ac/sigmaflo2)|[최동근](https://github.com/reddevilmidzy)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=cdg0228)](https://solved.ac/cdg0228)|
 |[박철민](https://github.com/fe26min)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=fe26min)](https://solved.ac/fe26min)|[최은녕](https://github.com/doseee)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=doseee)](https://solved.ac/doseee)|
-|[이현진](https://github.com/ramelHJ)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=ehj1107)](https://solved.ac/ehj1107)|[채정영](https://github.com/qpalzmm22)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=qpalzmm22)](https://solved.ac/qpalzmm22)|
-|[이호윤](https://github.com/HoYoon-Lee)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=silvernyangz)](https://solved.ac/silvernyangz)|[태현정](https://github.com/staehj)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=sophiatae33)](https://solved.ac/sophiatae33)|
-|[홍승아](https://github.com/SeungAh-Hong)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=ghdtmddk1516)](https://solved.ac/ghdtmddk1516)|||
+|[이현진](https://github.com/ramelHJ)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=ehj1107)](https://solved.ac/ehj1107)|[이호윤](https://github.com/HoYoon-Lee)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=silvernyangz)](https://solved.ac/silvernyangz)|
+|[태현정](https://github.com/staehj)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=sophiatae33)](https://solved.ac/sophiatae33)|[홍승아](https://github.com/SeungAh-Hong)|[![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=ghdtmddk1516)](https://solved.ac/ghdtmddk1516)|
 
 
 <br><br>
