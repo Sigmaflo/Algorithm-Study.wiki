@@ -15,3 +15,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.15(수)|[[1446] 지름길](https://www.acmicpc.net/problem/1446)|`다이나믹프로그래밍` `다익스트라` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.16(목)|[[20055] 컨베이어 벨트 위의 로봇](https://www.acmicpc.net/problem/20055)|`구현` `시뮬레이션` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.03.16(목)|[[16235] 나무 재테크](https://www.acmicpc.net/problem/16235)|`구현` `자료구조` `시뮬레이션` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.17(금)|[[3425] 고스택](https://www.acmicpc.net/problem/3425)|`스택` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.17(금)|[[16235] 나무 재테크](https://www.acmicpc.net/problem/16235)|`구현` `자료구조` `시뮬레이션` |백준|
