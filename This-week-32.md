@@ -17,3 +17,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.03.16(목)|[[16235] 나무 재테크](https://www.acmicpc.net/problem/16235)|`구현` `자료구조` `시뮬레이션` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.17(금)|[[3425] 고스택](https://www.acmicpc.net/problem/3425)|`스택` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.17(금)|[[1722] 순열의 순서](https://www.acmicpc.net/problem/1722)|`구현` `조합론` |백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.03.18(토)|[[3568] iSharp](https://www.acmicpc.net/problem/3568)|`문자열` `파싱`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.18(토)|[[14945] 불장난](https://www.acmicpc.net/problem/14945)|`다이나믹 프로그래밍`|백준|
