@@ -17,3 +17,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.23(목)|[[27114] 조교의 맹연습](https://www.acmicpc.net/problem/27114)|`다이나믹 프로그래밍` `배낭 문제`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.03.24(금)|[[6087] 레이저 통신](https://www.acmicpc.net/problem/6087)|`다익스트라` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.03.24(금)|[[20920] 영단어 암기는 괴로워](https://www.acmicpc.net/problem/20920)|`자료구조` `문자열` `정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.03.25(토)|[[1248] Guess](https://www.acmicpc.net/problem/1248)|`브루트포스` `백트래킹|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.25(토)|[[2529] 부등호](https://www.acmicpc.net/problem/2529)|`브루트포스` `백트래킹`|백준|
