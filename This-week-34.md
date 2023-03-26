@@ -19,5 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.31(금)|[[2467] 용액](https://www.acmicpc.net/problem/2467)|`이분탐색` `두 포인터`|백준|
 |Lv.3|2023.04.01(토)|[[49191] 순위](https://school.programmers.co.kr/learn/courses/30/lessons/49191)|`그래프`|프로그래머스|
 |Lv.3|2023.04.01(토)|[[60061] 기둥과 보 설치](https://school.programmers.co.kr/learn/courses/30/lessons/60061)|`구현`|프로그래머스|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.02(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/7795)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.02(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1600)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.02(일)|[[21610] 마법사 상어와 비바라기](https://www.acmicpc.net/problem/21610)|`구현` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.02(일)|[[2011] 암호코드](https://www.acmicpc.net/problem/2011)|`다이나믹 프로그래밍`|백준|
