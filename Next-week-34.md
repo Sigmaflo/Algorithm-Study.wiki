@@ -9,8 +9,8 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.03.27(월)|[[2174] 로봇 시뮬레이션](https://www.acmicpc.net/problem/2174)|`구현` `시뮬레이션`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.03.27(월)|[[11559] Puyo Puyo](https://www.acmicpc.net/problem/11559)|`구현` `그래프 이론` `그래프 탐색` `너비 우선 탐색` `시뮬레이션`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.28(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/20166)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.28(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.03.28(화)|[[2014] 소수의 곱](https://www.acmicpc.net/problem/2014)|`정수론` `우선순위 큐`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.03.28(화)|[[11279] 최대 힙](https://www.acmicpc.net/problem/11279)|`자료 구조` `우선순위 큐`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.29(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.29(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.03.30(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
