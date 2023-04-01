@@ -1,5 +1,5 @@
 ### 🎅🏻&nbsp;&nbsp;문제 출제
-- 매주 주말에 다음 주 문제를 wiki 올려주세요.
+- 매주 주말에 다음 주 문제를 wiki에 올려주세요.
 - 문제는 `백준` 또는 `프로그래머스`에서 `2문제`를 정한 후 [`백준 그룹`](https://www.acmicpc.net/group/practice/15438)과 [`wiki`](https://github.com/Sigmaflo/Algorithm-Study/wiki)에 올려주세요.
 - 난이도는 백준 `실버3 ~ 골드1`, 프로그래머스 `레벨 1 ~ 4` 사이에서 출제해주세요.
 
