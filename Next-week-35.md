@@ -13,8 +13,8 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.04(화)|[[11066] 파일 합치기](https://www.acmicpc.net/problem/11066)|`다이나믹 프로그래밍`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.05(수)|[[1561] 놀이 공원](https://www.acmicpc.net/problem/1561)|`이분탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.04.05(수)|[[5676] 음주 코딩](https://www.acmicpc.net/problem/5676)|`세그먼트 트리` `자료구조`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.06(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.06(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.06(목)|[[15661] 링크와 스타트](https://www.acmicpc.net/problem/15661)|`브루트포스` `비트마스킹` `백트래킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.06(목)|[[14391] 종이 조각](https://www.acmicpc.net/problem/14391)|`브루트포스` `비트마스킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.07(금)|[싸움땅](https://www.codetree.ai/training-field/frequent-problems/battle-ground/description?page=3&pageSize=20&username=)|`Simulation`|코드트리|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.07(금)|[나무 타이쿤](https://www.codetree.ai/training-field/frequent-problems/tree-tycoon/description?page=2&pageSize=20&username=)|`Simulation`|코드트리|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.08(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
