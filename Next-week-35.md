@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.03(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.03(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.03(월)|[[14676] 영우는 사기꾼?](https://www.acmicpc.net/problem/14676)|`위상 정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.03(월)|[[1135] 뉴스 전하기](https://www.acmicpc.net/problem/1135)|`다이나믹 프로그래밍`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.04(화)|[[2343] 기타 레슨](https://www.acmicpc.net/problem/2343)|`이분 탐색` `매개 변수 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.04(화)|[[11066] 파일 합치기](https://www.acmicpc.net/problem/11066)|`다이나믹 프로그래밍`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.05(수)|[[1561] 놀이 공원](https://www.acmicpc.net/problem/1561)|`이분탐색`|백준|
