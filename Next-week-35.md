@@ -19,5 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.07(금)|[나무 타이쿤](https://www.codetree.ai/training-field/frequent-problems/tree-tycoon/description?page=2&pageSize=20&username=)|`Simulation`|코드트리|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.08(토)|[[2564] 경비원](https://www.acmicpc.net/problem/2564)|`구현` `많은 조건 분기`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.08(토)|[[13258] 복권 + 은행](https://www.acmicpc.net/problem/13258)|`수학` `다이나믹 프로그래밍`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.09(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/7795)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.09(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1600)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.09(일)|[[14891] 톱니바퀴](https://www.acmicpc.net/problem/14891)|`구현` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.09(일)|[[1520] 내리막 길](https://www.acmicpc.net/problem/1520)|`다이나믹 프로그래밍`|백준|
