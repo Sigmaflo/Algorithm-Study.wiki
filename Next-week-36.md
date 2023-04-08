@@ -1,0 +1,23 @@
+Welcome to the Algorithm-Study wiki!
+
+### 📆 2023.04.10 ~ 2023.04.16
+
+***
+
+### ✏️ 알고리즘 문제
+|난이도|날짜|문제|분류|출처|
+|:--:|:--:|--|--|--| 
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.10(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.10(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.11(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/20166)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.11(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.12(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.12(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.13(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.13(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.14(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.14(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.15(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.15(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.16(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/7795)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.16(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1600)|`출제예정`|백준|
