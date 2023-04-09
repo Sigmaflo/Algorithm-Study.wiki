@@ -19,5 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.04.14(금)|[[2278] 그래프 복원](https://www.acmicpc.net/problem/2278)|`최단 경로`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/6.svg"/>|2023.04.15(토)|[[11723] 집합](https://www.acmicpc.net/problem/11723)|`구현` `비트마스킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.15(토)|[[2225] 합분해](https://www.acmicpc.net/problem/2225)|`수학` `다이나믹 프로그래밍`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.16(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/7795)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.16(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1600)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.16(일)|[[11265] 끝나지 않는 파티](https://www.acmicpc.net/problem/11265)|`그래프 이론` `플로이드-워셜`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.04.16(일)|[[18352] 특정 거리의 도시 찾기](https://www.acmicpc.net/problem/18352)|`그래프 이론` `그래프 탐색` `너비 우선 탐색` `데이크스트라`|백준|
