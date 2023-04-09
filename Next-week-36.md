@@ -9,8 +9,8 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.04.10(월)|[[12886] 돌 그룹](https://www.acmicpc.net/problem/12886)|`그래프 탐색` `너비 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.10(월)|[[20922] 겹치는 건 싫어](https://www.acmicpc.net/problem/20922)|`투포인터`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.11(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/20166)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.11(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.04.11(화)|[[2110] 출제예정](https://www.acmicpc.net/problem/2110)|`이분 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.11(화)|[[1167] 출제예정](https://www.acmicpc.net/problem/1167)|`트리`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.12(수)|[[8980] 택배](https://www.acmicpc.net/problem/8980)|`그리디`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.12(수)|[[1727] 커플 만들기](https://www.acmicpc.net/problem/1727)|`DP`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.04.13(목)|[[21921] 블로그](https://www.acmicpc.net/problem/21921)|`두 포인터`|백준|
