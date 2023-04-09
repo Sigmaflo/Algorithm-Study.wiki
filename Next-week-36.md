@@ -17,7 +17,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.04.13(목)|[[13305] 주유소](https://www.acmicpc.net/problem/13305)|`그리디 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.14(금)|[[20366] 같이 눈사람 만들래?](https://www.acmicpc.net/problem/20366)|`정렬`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.04.14(금)|[[2278] 그래프 복원](https://www.acmicpc.net/problem/2278)|`최단 경로`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.15(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.15(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/6.svg"/>|2023.04.15(토)|[[11723] 집합](https://www.acmicpc.net/problem/11723)|`구현` `비트마스킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.15(토)|[[2225] 출제예정](https://www.acmicpc.net/problem/2225)|`수학` `다이나믹 프로그래밍`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.16(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/7795)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.16(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1600)|`출제예정`|백준|
