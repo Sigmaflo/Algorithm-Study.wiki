@@ -11,8 +11,8 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.17(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.18(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/20166)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.18(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.19(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.19(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.19(수)|[[13549] 숨바꼭질 3](https://www.acmicpc.net/problem/13549)|`너비 우선 탐색` `다익스트라`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.19(수)|[[2468] 안전 영역](https://www.acmicpc.net/problem/2468)|`너비 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.20(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.20(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.04.21(금)|[[1027] 고층 건물](https://www.acmicpc.net/problem/1027)|`브루트포스 알고리즘`|백준|
