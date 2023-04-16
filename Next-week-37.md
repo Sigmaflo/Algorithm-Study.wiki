@@ -9,7 +9,7 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.17(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.17(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.18(화)|[[17609] 회문](https://www.acmicpc.net/problem/17609)|`문자열``두 포인터`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.18(화)|[[17609] 회문](https://www.acmicpc.net/problem/17609)|`문자열` `두 포인터`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.04.18(화)|[[2458] 키 순서](https://www.acmicpc.net/problem/2458)|`플로이드-워셜`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.04.19(수)|[[13549] 숨바꼭질 3](https://www.acmicpc.net/problem/13549)|`너비 우선 탐색` `다익스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.19(수)|[[2468] 안전 영역](https://www.acmicpc.net/problem/2468)|`너비 우선 탐색`|백준|
