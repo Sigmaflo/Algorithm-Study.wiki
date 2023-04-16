@@ -16,7 +16,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.20(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.20(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.04.21(금)|[[1027] 고층 건물](https://www.acmicpc.net/problem/1027)|`브루트포스 알고리즘`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.21(금)|[[2917] 늑대 사냥꾼](https://www.acmicpc.net/problem/1000)|`다익스트라`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.21(금)|[[2917] 늑대 사냥꾼](https://www.acmicpc.net/problem/1000)|`다익스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.04.22(토)|[[1515] 수 이어 쓰기](https://www.acmicpc.net/problem/1515)|`구현` `문자열` `그리디 알고리즘` `브루트포스`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.22(토)|[[2533] 사회망 서비스(SNS)](https://www.acmicpc.net/problem/2533)|`다이나믹 프로그래밍` `트리`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.23(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/7795)|`출제예정`|백준|
