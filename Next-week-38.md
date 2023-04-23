@@ -7,7 +7,7 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.24(월)|[[1766] 문제집](https://www.acmicpc.net/problem/1766)|`우선순위 큐``위상 정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.24(월)|[[1766] 문제집](https://www.acmicpc.net/problem/1766)|`우선순위 큐`,`위상 정렬`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.04.24(월)|[[10830] 행렬 제곱](https://www.acmicpc.net/problem/10830)|`분할 정복`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.25(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/20166)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.25(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
