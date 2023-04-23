@@ -19,5 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.04.28(금)|[[2573] 빙산](https://www.acmicpc.net/problem/2573)|`구현`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.29(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.29(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.30(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/7795)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.04.30(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1600)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.04.30(일)|[[2143] 두 배열의 합](https://www.acmicpc.net/problem/2143)|`이분 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.04.30(일)|[[2461] 대표 선수](https://www.acmicpc.net/problem/2461)|`두 포인터`|백준|
