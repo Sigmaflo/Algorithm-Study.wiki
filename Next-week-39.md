@@ -9,8 +9,8 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.05.01(월)|[[20310] 타노스](https://www.acmicpc.net/problem/20310)|`문자열` `그리디 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.05.01(월)|[[3758] KCPC](https://www.acmicpc.net/problem/3758)|`정렬`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.02(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/20166)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.02(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.02(화)|[[14725] 개미굴](https://www.acmicpc.net/problem/14725)|`트라이`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.05.02(화)|[[13699] 점화식](https://www.acmicpc.net/problem/13699)|`dp`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.03(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.03(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.04(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
