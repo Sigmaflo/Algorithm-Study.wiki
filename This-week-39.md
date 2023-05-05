@@ -19,5 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.05(금)|[[9177] 단어 섞기](https://www.acmicpc.net/problem/9177)|`다이나믹 프로그래밍` `그래프 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.06(토)|[[1083] 소트](https://www.acmicpc.net/problem/1083)|`정렬` `그리디`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.06(토)|[[19638] 센티와 마법의 뿅망치](https://www.acmicpc.net/problem/19638)|`구현`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.07(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.07(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.05.07(일)|[[20006] 랭킹전 대기열](https://www.acmicpc.net/problem/20006)|`구현` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.07(일)|[[23288] 주사위 굴리기 2](https://www.acmicpc.net/problem/23288)|`구현` `시뮬레이션`|백준|
