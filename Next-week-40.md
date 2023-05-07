@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.08(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.08(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.08(월)|[[10136] 공주님을 구해라!](https://www.acmicpc.net/problem/10136)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.08(월)|[[22251] 빌런 호석](https://www.acmicpc.net/problem/22251)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.05.09(화)|[[19637] IF문 좀 대신 써줘](https://www.acmicpc.net/problem/19637)|`이분 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.05.09(화)|[[22233] 가희와 키워드](https://www.acmicpc.net/problem/22233)|`문자열` `해시`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.05.10(수)|[[1545] 안티 팰린드롬](https://www.acmicpc.net/problem/1545)|`그리디`|백준|
