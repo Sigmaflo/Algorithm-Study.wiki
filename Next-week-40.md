@@ -9,8 +9,8 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.08(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.08(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.09(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/20166)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.09(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.05.09(화)|[[19637] IF문 좀 대신 써줘](https://www.acmicpc.net/problem/19637)|`이분 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.05.09(화)|[[22233] 가희와 키워드](https://www.acmicpc.net/problem/22233)|`문자열` `해시`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.05.10(수)|[[1545] 안티 팰린드롬](https://www.acmicpc.net/problem/1545)|`그리디`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.10(수)|[[21738] 얼음깨기 펭귄](https://www.acmicpc.net/problem/21738)|`그래프` `트리` |백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.11(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
