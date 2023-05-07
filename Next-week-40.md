@@ -17,7 +17,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.11(목)|[[1013] Contact](https://www.acmicpc.net/problem/1013)|`정규 표현식`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.12(금)|[[20164] 홀수 홀릭 호석](https://www.acmicpc.net/problem/20164)|`구현` `브루트포스 알고리즘` `재귀`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.12(금)|[[20165] 인내의 도미노 장인 호석](https://www.acmicpc.net/problem/20165)|`구현` `시뮬레이션`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.13(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.13(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.13(토)|[[1342] 행운의 문자열](https://www.acmicpc.net/problem/1342)|`브루트포스 알고리즘`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.05.13(토)|[[2872] 우리집엔 도서관이 있어](https://www.acmicpc.net/problem/2872)|`그리디 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.14(일)|[[2166] 다각형의 면적](https://www.acmicpc.net/problem/2166)|`기하학`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.14(일)|[[1091] 카드 섞기](https://www.acmicpc.net/problem/1091)|`구현`|백준|
