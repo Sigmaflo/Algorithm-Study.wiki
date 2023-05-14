@@ -13,8 +13,8 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.16(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.17(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.17(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.18(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.18(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.05.18(목)|[[23059] 리그 오브 레게노](https://www.acmicpc.net/problem/23059)|`위상정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.18(목)|[[6987] 월드컵](https://www.acmicpc.net/problem/6987)|`백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.19(금)|[[2638] 치즈](https://www.acmicpc.net/problem/2638)|`구현` `깊이 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.19(금)|[[4386] 별자리 만들기](https://www.acmicpc.net/problem/4386)|`최소 스패닝 트리`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.20(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
