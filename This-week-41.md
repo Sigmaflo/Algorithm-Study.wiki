@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.15(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.15(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.15(월)|[[16198] 에너지 모으기](https://www.acmicpc.net/problem/16198)|`벡트래킹`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.15(월)|[[15486] 퇴사 2](https://www.acmicpc.net/problem/15486)|`다이나믹 프로그래밍`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.16(화)|[[1670] 정상 회담 2](https://www.acmicpc.net/problem/1670)|`DP`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.16(화)|[[1796] 신기한 키보드](https://www.acmicpc.net/problem/1796)|`DP`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.17(수)|[[1043] 거짓말](https://www.acmicpc.net/problem/1043)|`분리 집합`|백준|
