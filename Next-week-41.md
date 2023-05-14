@@ -9,7 +9,7 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.15(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.15(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.16(화)|[[1670] 정상 회담 2](https://www.acmicpc.net/problem/1670)|`DP`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.16(화)|[[1670] 정상 회담 2](https://www.acmicpc.net/problem/1670)|`DP`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.16(화)|[[1796] 신기한 키보드](https://www.acmicpc.net/problem/1796)|`DP`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.17(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.17(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
