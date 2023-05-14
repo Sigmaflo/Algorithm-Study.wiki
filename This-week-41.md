@@ -17,7 +17,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.18(목)|[[6987] 월드컵](https://www.acmicpc.net/problem/6987)|`백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.19(금)|[[2638] 치즈](https://www.acmicpc.net/problem/2638)|`구현` `깊이 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.19(금)|[[4386] 별자리 만들기](https://www.acmicpc.net/problem/4386)|`최소 스패닝 트리`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.20(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.20(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.20(토)|[[21922] 학부 연구생 민상](https://www.acmicpc.net/problem/21922)|`구현` `그래프 이론` `그래프 탐색` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.20(토)|[[15683] 감시](https://www.acmicpc.net/problem/15683)|`구현` `브루트포스 알고리즘` `시뮬레이션` `백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.21(일)|[[18290] NM과 K (1)](https://www.acmicpc.net/problem/18290)|`백트래킹` `브루트포스 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.05.21(일)|[[10025] 게으른 백곰](https://www.acmicpc.net/problem/10025)|`누적 합` `슬라이딩 윈도우` `두 포인터`|백준|
