@@ -15,8 +15,8 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.24(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.25(목)|[[13144] List of Unique Numbers](https://www.acmicpc.net/problem/13144)|`두 포인터`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.25(목)|[[8972] 미친 아두이노](https://www.acmicpc.net/problem/8972)|`구현` `시뮬레이션`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.26(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.26(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.26(금)|[[1949] 우수 마을](https://www.acmicpc.net/problem/1949)|`dp`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.26(금)|[[27084] 카드 뽑기](https://www.acmicpc.net/problem/27084)|`수학`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.27(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.27(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.28(일)|[[20665] 독서실 거리두기](https://www.acmicpc.net/problem/20665)|`구현` `시뮬레이션`|백준|
