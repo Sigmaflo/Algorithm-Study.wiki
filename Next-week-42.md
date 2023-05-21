@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.22(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.22(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.22(월)|[[2118] 두 개의 탑](https://www.acmicpc.net/problem/2118)|`누적 합` `두 포인터`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.22(월)|[[10844] 쉬운 계단 수](https://www.acmicpc.net/problem/10844)|`다이나믹 프로그래밍`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.23(화)|[[1451] 직사각형으로 나누기](https://www.acmicpc.net/problem/1451)|`완전탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.05.23(화)|[[10819] 차이를 최대로](https://www.acmicpc.net/problem/10819)|`완전탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.24(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
