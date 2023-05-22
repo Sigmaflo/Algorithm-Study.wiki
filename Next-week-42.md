@@ -11,8 +11,8 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.22(월)|[[10844] 쉬운 계단 수](https://www.acmicpc.net/problem/10844)|`다이나믹 프로그래밍`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.23(화)|[[1451] 직사각형으로 나누기](https://www.acmicpc.net/problem/1451)|`완전탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.05.23(화)|[[10819] 차이를 최대로](https://www.acmicpc.net/problem/10819)|`완전탐색`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.24(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.24(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.24(수)|[[2234] 성곽](https://www.acmicpc.net/problem/2234)|`그래프 이론`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.24(수)|[[17144] 미세먼지 안녕!](https://www.acmicpc.net/problem/17144)|`구현`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.25(목)|[[13144] List of Unique Numbers](https://www.acmicpc.net/problem/13144)|`두 포인터`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.05.25(목)|[[8972] 미친 아두이노](https://www.acmicpc.net/problem/8972)|`구현` `시뮬레이션`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.05.26(금)|[[1949] 우수 마을](https://www.acmicpc.net/problem/1949)|`dp`|백준|
