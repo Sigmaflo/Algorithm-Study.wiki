@@ -9,8 +9,8 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.05.29(월)|[[2668] 숫자고르기](https://www.acmicpc.net/problem/2668)|`깊이 우선 탐색` `그래프 이론` `그래프 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.29(월)|[[1495] 기타리스트](https://www.acmicpc.net/problem/1495)|`다이나믹 프로그래밍`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.30(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.30(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.05.30(화)|[[6236] 용돈 관리](https://www.acmicpc.net/problem/6236)|`이분 탐색`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.05.30(화)|[[17140] 이차원 배열과 연산](https://www.acmicpc.net/problem/17140)|`구현`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.31(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.05.31(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.01(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
