@@ -19,5 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.06.02(금)|[[6087] 레이저 통신](https://www.acmicpc.net/problem/6087)|`데이크스트라`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.03(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.03(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.04(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.04(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.06.04(일)|[[1033] 칵테일](https://www.acmicpc.net/problem/1033)|`[유클리드 호제법](https://www.acmicpc.net/problem/tag/26)`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.06.04(일)|[[1049] 기타줄](https://www.acmicpc.net/problem/1049)|`수학`|백준|
