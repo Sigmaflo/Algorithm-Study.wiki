@@ -17,7 +17,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.01(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.06.02(금)|[[1976] 여행 가자](https://www.acmicpc.net/problem/1976)|`분리 집합`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.06.02(금)|[[6087] 레이저 통신](https://www.acmicpc.net/problem/6087)|`데이크스트라`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.03(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.03(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.03(토)|[[26648] 물정수열](https://www.acmicpc.net/problem/26648)|`그리디`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.06.03(토)|[[13459] 구슬 탈출](https://www.acmicpc.net/problem/13459)|`구현` `bfs`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.06.04(일)|[[1033] 칵테일](https://www.acmicpc.net/problem/1033)|`유클리드 호제법`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.06.04(일)|[[1049] 기타줄](https://www.acmicpc.net/problem/1049)|`수학`|백준|
