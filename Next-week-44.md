@@ -19,5 +19,5 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.09(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.06.10(토)|[[16928] 뱀과 사다리 게임](https://www.acmicpc.net/problem/16928)|`너비 우선 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.06.10(토)|[[2116] 주사위 쌓기](https://www.acmicpc.net/problem/2116)|`구현` `브루트포스 알고리즘`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.11(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.11(일)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.06.11(일)|[[25180] 썸 팰린드롬](https://www.acmicpc.net/problem/25180)|`그리디`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.06.11(일)|[[1799] 비숍](https://www.acmicpc.net/problem/1799)|`백트래킹`|백준|
