@@ -13,8 +13,8 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.13(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.06.14(수)|[[2607] 비슷한 단어](https://www.acmicpc.net/problem/2607)|`구현` `문자열`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.06.14(수)|[[1245] 농장 관리](https://www.acmicpc.net/problem/1245)|`너비 우선 탐색` `깊이 우선 탐색`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.15(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.15(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.06.15(목)|[[2169] 로봇 조종하기](https://www.acmicpc.net/problem/2169)|`다이나믹 프로그래밍`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.06.15(목)|[[2304] 창고 다각형](https://www.acmicpc.net/problem/2304)|`스택`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.16(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.16(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.17(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
