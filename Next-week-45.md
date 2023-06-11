@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.12(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.12(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.06.12(월)|[[1004] 어린 왕자](https://www.acmicpc.net/problem/1004)|`수학`, `기하학`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.06.12(월)|[[1018] 체스판 다시 칠하기](https://www.acmicpc.net/problem/1018)|`브루트포스`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.13(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.13(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.06.14(수)|[[2607] 비슷한 단어](https://www.acmicpc.net/problem/2607)|`구현` `문자열`|백준|
