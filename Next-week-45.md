@@ -17,7 +17,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.06.15(목)|[[2304] 창고 다각형](https://www.acmicpc.net/problem/2304)|`스택`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.16(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.16(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.17(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.17(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.06.17(토)|[[16639] 괄호 추가하기 3](https://www.acmicpc.net/problem/16639)|`브루트포스` `DP`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.06.17(토)|[[18258] 큐 2](https://www.acmicpc.net/problem/18258)|`큐`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/7.svg"/>|2023.06.18(일)|[[5568] 카드 놓기](https://www.acmicpc.net/problem/5568)|`백트래킹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.06.18(일)|[[16938] 캠프 준비](https://www.acmicpc.net/problem/16938)|`백트래킹`|백준|
