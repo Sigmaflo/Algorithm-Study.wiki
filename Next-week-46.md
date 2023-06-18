@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.19(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.19(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.06.19(월)|[[6051] 시간 여행](https://www.acmicpc.net/problem/6051)|`자료구조`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.06.19(월)|[[2477] 참외밭](https://www.acmicpc.net/problem/2477)|`수학` `기하`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.20(화)|[[2527] 직사각형](https://www.acmicpc.net/problem/2527)|`기하학`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.06.20(화)|[[21758] 꿀 따기](https://www.acmicpc.net/problem/21758)|`누적 합`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.21(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
