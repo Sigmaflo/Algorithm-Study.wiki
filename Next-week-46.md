@@ -9,8 +9,8 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.19(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.19(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.20(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.20(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.20(화)|[[2527] 직사각형](https://www.acmicpc.net/problem/2527)|`기하학`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.20(화)|[[21758] 꿀 따기](https://www.acmicpc.net/problem/21758)|`누적 합`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.21(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.21(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.22(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
