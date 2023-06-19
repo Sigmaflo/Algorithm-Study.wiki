@@ -17,7 +17,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.22(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.23(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.23(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.24(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.24(토)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.24(토)|[[17484] 진우의 달 여행](https://www.acmicpc.net/problem/17484)|`dp`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.06.24(토)|[[2179] 비슷한 단어](https://www.acmicpc.net/problem/2179)|`자료구조`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.06.25(일)|[[6198] 옥상 정원 꾸미기](https://www.acmicpc.net/problem/6198)|`자료 구조` `스택`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.06.25(일)|[[12933] 오리](https://www.acmicpc.net/problem/12933)|`문자열` `그리디 알고리`|백준|
