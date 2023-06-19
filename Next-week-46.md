@@ -13,8 +13,8 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/11.svg"/>|2023.06.20(화)|[[21758] 꿀 따기](https://www.acmicpc.net/problem/21758)|`누적 합`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.21(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.21(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.22(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.22(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.22(목)|[[1946] 신입사원](https://www.acmicpc.net/problem/1946)|`그리디 알고리즘` `정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.06.22(목)|[[5212] 지구 온난화](https://www.acmicpc.net/problem/5212)|`구현`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.23(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.23(금)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.06.24(토)|[[17484] 진우의 달 여행](https://www.acmicpc.net/problem/17484)|`dp`|백준|
