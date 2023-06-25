@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.26(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.26(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.06.26(월)|[[18809] Gaaaaaaaaaarden](https://www.acmicpc.net/problem/18809)|`브루트포스` `bfs`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.06.26(월)|[[1339] 단어 수학](https://www.acmicpc.net/problem/1339)|`그리디`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.27(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.27(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.06.28(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
