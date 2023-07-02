@@ -9,8 +9,8 @@ Welcome to the Algorithm-Study wiki!
 |:--:|:--:|--|--|--| 
 |<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.07.03(월)|[[2406] 안정적인 네트워크](https://www.acmicpc.net/problem/2406)|`최소 신장 트리`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.03(월)|[[15724] 주지수](https://www.acmicpc.net/problem/15724)|`dp`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.04(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.04(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.07.04(화)|[[1024] 수열의 합](https://www.acmicpc.net/problem/1024)|`수학`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.07.04(화)|[[1043] 거짓말](https://www.acmicpc.net/problem/1043)|`그래프탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.05(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.05(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.06(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
