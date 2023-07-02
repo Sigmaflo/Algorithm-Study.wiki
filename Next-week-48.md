@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.03(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.03(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.07.03(월)|[[2406] 안정적인 네트워크](https://www.acmicpc.net/problem/2406)|`최소 신장 트리`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.03(월)|[[15724] 주지수](https://www.acmicpc.net/problem/15724)|`dp`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.04(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.04(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.05(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
