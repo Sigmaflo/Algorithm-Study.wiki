@@ -11,8 +11,8 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.03(월)|[[15724] 주지수](https://www.acmicpc.net/problem/15724)|`dp`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.07.04(화)|[[1024] 수열의 합](https://www.acmicpc.net/problem/1024)|`수학`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.07.04(화)|[[1043] 거짓말](https://www.acmicpc.net/problem/1043)|`그래프탐색`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.05(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.05(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/8.svg"/>|2023.07.05(수)|[[8911] 거북이](https://www.acmicpc.net/problem/8911)|`구현` `시뮬레이션`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.07.05(수)|[[14620] 꽃길](https://www.acmicpc.net/problem/14620)|`브루트포스 알고리즘`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.06(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.06(목)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.07.07(금)|[[17128] 소가 정보섬에 올라온 이유](https://www.acmicpc.net/problem/17128)|`수학` `구현`|백준|
