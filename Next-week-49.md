@@ -7,8 +7,8 @@ Welcome to the Algorithm-Study wiki!
 ### ✏️ 알고리즘 문제
 |난이도|날짜|문제|분류|출처|
 |:--:|:--:|--|--|--| 
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.10(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.10(월)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.07.10(월)|[[10800] 컬러볼](https://www.acmicpc.net/problem/10800)|`구현` `정렬`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.07.10(월)|[[17136] 색종이 붙이기](https://www.acmicpc.net/problem/17136)|`백트래킹` `브루트포스`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.11(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.11(화)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.07.12(수)|[[14248] 점프 점프](https://www.acmicpc.net/problem/14248)|`그래프 이론` `그래프 탐색` `너비 우선 탐색` `깊이 우선 탐색`|백준|
