@@ -10,7 +10,7 @@ Welcome to the Algorithm-Study wiki!
 |<img height="23px" src="https://static.solved.ac/tier_small/15.svg"/>|2023.07.17(월)|[[1562] 계단 수](https://www.acmicpc.net/problem/1562)|`dp`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/14.svg"/>|2023.07.17(월)|[[5213] 과외맨](https://www.acmicpc.net/problem/5213)|`그래프 탐색`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/12.svg"/>|2023.07.18(화)|[[1956] 운동](https://www.acmicpc.net/problem/1956)|`플로이드-워셜`|백준|
-|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.07.18(화)|[[2533] 사회망 서비스](https://www.acmicpc.net/problem/2533)|`트리에서 다이나믹 트리`|백준|
+|<img height="23px" src="https://static.solved.ac/tier_small/13.svg"/>|2023.07.18(화)|[[2533] 사회망 서비스](https://www.acmicpc.net/problem/2533)|`트리에서 다이나믹`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.19(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/10.svg"/>|2023.07.19(수)|[[1000] 출제예정](https://www.acmicpc.net/problem/1000)|`출제예정`|백준|
 |<img height="23px" src="https://static.solved.ac/tier_small/9.svg"/>|2023.07.20(목)|[[2805] 나무 자르기](https://www.acmicpc.net/problem/2805)|`이분탐색`|백준|
